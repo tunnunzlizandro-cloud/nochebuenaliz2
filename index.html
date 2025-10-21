@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nochebuena (Euphorbia pulcherrima)</title>
+  <meta name="description" content="Ficha informativa de la Nochebuena (poinsettia): descripción, taxonomía, cultivo, usos y precauciones." />
+  <style>
+    :root {
+      --brand:#ef4444;       /* rojo principal */
+      --brand-2:#b91c1c;     /* rojo oscuro */
+      --surface:#fff5f5;     /* fondo suave rosado */
+      --card:#ffffff;
+      --ink:#0f172a;
+      --muted:#475569;
+      --ring:#ffe4e6;
+      --radius:14px;
+      --shadow:0 6px 20px rgba(2,6,23,.06);
+    }
+    * { box-sizing:border-box; }
+    html,body { margin:0; padding:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial; color:var(--ink); }
+    body { background: linear-gradient(180deg, var(--surface), #fff9f9 35%); }
+    header.hero {
+      background: linear-gradient(180deg, var(--brand), var(--brand-2));
+      color:white;
+      padding: 30px 16px 20px;
+      text-align:center;
+      position: sticky; top:0; z-index: 10;
+    }
+    header.hero h1 { margin:6px 0 0; font-size: 1.8rem; }
+    header.hero p { margin: 4px 0 0; opacity:.95; }
+    .container { max-width: 980px; margin: 0 auto; padding: 18px; }
+    .tabs { display:flex; gap:10px; justify-content:center; background:#fff1f2; border:1px solid var(--ring); border-radius:var(--radius); padding:10px; position: sticky; top:78px; z-index:9; }
+    .tab-btn { background:#fff; border:1px solid var(--ring); border-radius:10px; padding:8px 12px; cursor:pointer; font-weight:600; }
+    .tab-btn:hover { background:#fff7f7; }
+    section.card { background:var(--card); border:1px solid var(--ring); border-radius:var(--radius); box-shadow:var(--shadow); padding:18px; margin:16px auto; }
+    section.card h2 { margin-top:0; }
+    .grid { display:grid; grid-template-columns: 1.7fr 1fr; gap:16px; }
+    .grid.reverse { grid-template-columns: 1fr 1.3fr; }
+    img.resp { width:100%; height:auto; border-radius:12px; border:1px solid var(--ring); }
+    ul { margin: 8px 0 0 18px; }
+    .muted { color: var(--muted); }
+    footer { text-align:center; padding:28px 0; color:#64748b; }
+    .chip { display:inline-block; padding:4px 10px; border-radius:999px; border:1px solid var(--ring); background:#fff7f7; font-size:.86rem; margin-right:6px; }
+    @media (max-width: 820px) {
+      .grid, .grid.reverse { grid-template-columns: 1fr; }
+      .tabs { top:70px; overflow:auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="muted" style="font-weight:600;">Nochebuena</div>
+      <h1>Euphorbia pulcherrima</h1>
+      <p class="muted">Flor de Pascua • Poinsettia • Familia Euphorbiaceae • Originaria de México</p>
+    </div>
+  </header>
+  <div class="container">
+    <nav class="tabs" aria-label="Secciones">
+      <a class="tab-btn" href="#descripcion">Descripción</a>
+      <a class="tab-btn" href="#taxonomia">Taxonomía</a>
+      <a class="tab-btn" href="#cultivo">Cultivo</a>
+      <a class="tab-btn" href="#usos">Usos</a>
+      <a class="tab-btn" href="#precauciones">Precauciones</a>
+    </nav>
+
+    <section id="descripcion" class="card">
+      <div class="grid">
+        <div>
+          <h2>Descripción general</h2>
+          <p>La <strong>nochebuena</strong> es un arbusto caducifolio cuyas <strong>brácteas</strong> (hojas modificadas) se tornan rojas, rosas o blancas en invierno. Las flores verdaderas son los pequeños <em>ciatios</em> amarillos en el centro.</p>
+          <p>Puede alcanzar <strong>0.6–4 m</strong> de altura y contiene látex lechoso, característico del género <em>Euphorbia</em>.</p>
+          <div class="muted">
+            <span class="chip">Fotoperiodo corto</span>
+            <span class="chip">Invierno</span>
+            <span class="chip">Ornamental</span>
+          </div>
+        </div>
+        <div>
+          <img class="resp" src="assets/img/nochebuena_desc.png" alt="Nochebuena: brácteas rojas">
+        </div>
+      </div>
+    </section>
+
+    <section id="taxonomia" class="card">
+      <h2>Taxonomía</h2>
+      <ul>
+        <li><strong>Reino:</strong> Plantae</li>
+        <li><strong>Familia:</strong> Euphorbiaceae</li>
+        <li><strong>Género:</strong> <em>Euphorbia</em></li>
+        <li><strong>Especie:</strong> <em>Euphorbia pulcherrima</em> Willd. ex Klotzsch</li>
+        <li><strong>Nombres comunes:</strong> Nochebuena, Flor de Pascua, Poinsettia</li>
+        <li><strong>Distribución original:</strong> Mesoamérica (principalmente México)</li>
+      </ul>
+    </section>
+
+    <section id="cultivo" class="card">
+      <div class="grid reverse">
+        <div>
+          <img class="resp" src="assets/img/nochebuena_2.png" alt="Nochebuena en contexto">
+        </div>
+        <div>
+          <h2>Cultivo y cuidados</h2>
+          <ul>
+            <li><strong>Luz:</strong> brillante indirecta en interior; semisombra en exterior.</li>
+            <li><strong>Temperatura:</strong> 15–22&nbsp;°C; evitar fríos intensos (&lt;10&nbsp;°C).</li>
+            <li><strong>Riego:</strong> moderado; sustrato ligeramente húmedo y con buen drenaje.</li>
+            <li><strong>Sustrato:</strong> mezcla aireada con materia orgánica (turba + perlita).</li>
+            <li><strong>Fertilización:</strong> cada 2–3 semanas en crecimiento.</li>
+            <li><strong>Poda:</strong> fin de invierno/primavera para promover ramificación.</li>
+            <li><strong>Coloración de brácteas:</strong> requiere <em>días cortos</em> (12–14 h de oscuridad) por 8–10 semanas en otoño.</li>
+            <li><strong>Propagación:</strong> esquejes apicales; el látex puede irritar la piel.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="usos" class="card">
+      <h2>Usos y beneficios</h2>
+      <p>Es una de las plantas ornamentales más populares en temporada navideña. Se utiliza en maceta y jardinería por sus vistosas brácteas. También tiene valor cultural en celebraciones decembrinas.</p>
+      
+    </section>
+
+    <section id="precauciones" class="card">
+      <h2>Precauciones</h2>
+      <div class="grid">
+        <div>
+          <ul>
+            <li>El <strong>látex</strong> puede causar irritación leve en piel y ojos.</li>
+            <li>De <strong>baja toxicidad</strong> en humanos; puede provocar malestar gastrointestinal si se ingiere.</li>
+            <li>Mantener fuera del alcance de <strong>niños y mascotas</strong>.</li>
+          </ul>
+          <p class="muted">La idea de que es “altamente venenosa” es exagerada; de todos modos, manipúlala con cuidado.</p>
+        </div>
+        <div>
+          <img class="resp" src="assets/img/nochebuena_precauciones.png" alt="Detalle de Nochebuena">
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 • Hecho por <strong>Lizandro Nuñez Tun-Informática 508
+      </strong>
+    </footer>
+  </div>
+</body>
+</html>
